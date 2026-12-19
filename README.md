@@ -127,4 +127,6 @@ GitHub: https://github.com/bharathtejad18
 
 ## License
 
-This project is open-source and available under the MIT License.
+This project is open-source and available under the MIT License.## Application Screenshot
+
+![DevTrack Dashboard](screenshots/dashboard.png)
